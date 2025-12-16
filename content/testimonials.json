@@ -1,0 +1,27 @@
+{
+    "subtitle": "Kind Words",
+    "title": "From Our Cherished Clients",
+    "items": [
+        {
+            "id": 1,
+            "quote": "Roseitta transformed my mother's vintage veil into something utterly magical. The delicate florals they added made me weep with joy on my wedding day. This is artistry at its finest.",
+            "name": "Eleanor Mitchell",
+            "title": "Bride, June 2024",
+            "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&h=120&fit=crop"
+        },
+        {
+            "id": 2,
+            "quote": "I commissioned a christening gown for my daughter, and what Isabella and her team created exceeded every expectation. The hand-stitched doves and delicate lacework will be treasured for generations.",
+            "name": "Victoria Chen",
+            "title": "Mother of Clara, May 2024",
+            "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&h=120&fit=crop"
+        },
+        {
+            "id": 3,
+            "quote": "As a wedding planner, I've worked with many artisans, but Roseitta stands apart. Their attention to detail, their patience, and their pure artistry make them my only recommendation for bridal embroidery.",
+            "name": "Margot Beaumont",
+            "title": "Wedding Planner",
+            "image": "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=120&h=120&fit=crop"
+        }
+    ]
+}

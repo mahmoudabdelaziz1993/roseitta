@@ -1,0 +1,97 @@
+{
+  "navigation": {
+    "logo": "Roseitta",
+    "links": [
+      {
+        "label": "Our Story",
+        "href": "#about"
+      },
+      {
+        "label": "Services",
+        "href": "#services"
+      },
+      {
+        "label": "Portfolio",
+        "href": "#gallery"
+      },
+      {
+        "label": "Kind Words",
+        "href": "#testimonials"
+      }
+    ],
+    "cta": {
+      "label": "Begin Your Journey",
+      "href": "#order"
+    }
+  },
+  "hero": {
+    "tagline": "Handcrafted with Love",
+    "title": "Where Thread Meets",
+    "titleAccent": "Timeless",
+    "titleEnd": "Beauty",
+    "description": "Each stitch carries a story. We transform fabric into heirloom pieces that capture the essence of your most cherished moments.",
+    "primaryCta": {
+      "label": "Request a Consultation",
+      "href": "#order"
+    },
+    "secondaryCta": {
+      "label": "Explore Our Work",
+      "href": "#gallery"
+    }
+  },
+  "about": {
+    "subtitle": "Our Story",
+    "title": "A Legacy of Artistry & Devotion",
+    "paragraphs": [
+      "Founded in the quiet corners of a sunlit atelier, Roseitta was born from a passion for preserving the ancient art of hand embroidery. Every piece we create is a meditation—a slow, intentional journey from thread to treasure.",
+      "We believe that true luxury lies not in speed, but in the devotion of hands that craft with care. Our artisans spend countless hours perfecting each motif, ensuring that your piece becomes an heirloom worthy of generations.",
+      "From delicate bridal veils adorned with whispered florals to christening gowns embellished with ancestral patterns, we bring your dreams to life with needle and thread."
+    ],
+    "signature": "— Isabella Rose, Founder",
+    "image": "/Images/about-figure01.png"
+  },
+  "footer": {
+    "tagline": "Handcrafted luxury embroidery for life's most precious moments. Each stitch, a labor of love.",
+    "explore": [
+      {
+        "label": "Our Story",
+        "href": "#about"
+      },
+      {
+        "label": "Services",
+        "href": "#services"
+      },
+      {
+        "label": "Portfolio",
+        "href": "#gallery"
+      },
+      {
+        "label": "Testimonials",
+        "href": "#testimonials"
+      }
+    ],
+    "support": [
+      {
+        "label": "Request Quote",
+        "href": "#order"
+      },
+      {
+        "label": "Care Instructions",
+        "href": "#"
+      },
+      {
+        "label": "FAQ",
+        "href": "#"
+      },
+      {
+        "label": "Shipping",
+        "href": "#"
+      }
+    ],
+    "newsletter": {
+      "title": "Stay Inspired",
+      "description": "Receive our seasonal lookbooks and exclusive behind-the-scenes stories."
+    },
+    "copyright": "© 2024 Roseitta. Handcrafted with ♥ and devotion."
+  }
+}

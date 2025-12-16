@@ -1,0 +1,42 @@
+{
+    "subtitle": "Portfolio",
+    "title": "Our Cherished Creations",
+    "items": [
+        {
+            "id": "grace",
+            "title": "Grace Collection",
+            "category": "Bridal Gown",
+            "image": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=400&h=400&fit=crop"
+        },
+        {
+            "id": "botanical",
+            "title": "Botanical Dreams",
+            "category": "Veil Detail",
+            "image": "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=400&h=400&fit=crop"
+        },
+        {
+            "id": "ethereal",
+            "title": "Ethereal Lace",
+            "category": "Sleeve Detail",
+            "image": "https://images.unsplash.com/photo-1537832816519-689ad163238b?w=400&h=400&fit=crop"
+        },
+        {
+            "id": "whispered",
+            "title": "Whispered Garden",
+            "category": "Custom Bodice",
+            "image": "https://images.unsplash.com/photo-1519657337289-713b8ead3e8d?w=400&h=400&fit=crop"
+        },
+        {
+            "id": "artisan",
+            "title": "Artisan Process",
+            "category": "Behind the Scenes",
+            "image": "https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?w=400&h=400&fit=crop"
+        },
+        {
+            "id": "roses",
+            "title": "Silk Roses",
+            "category": "Table Runner",
+            "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop"
+        }
+    ]
+}
