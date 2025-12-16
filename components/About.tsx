@@ -15,7 +15,7 @@ export function About({ subtitle, title, paragraphs, signature, image }: AboutPr
     const { ref, isInView } = useInView();
 
     return (
-        <section id="about" className="py-24 bg-cream">
+        <section id="about" className="py-24 bg-card text-card-foreground">
             <div className="container mx-auto px-6">
                 <div
                     ref={ref}
@@ -35,15 +35,15 @@ export function About({ subtitle, title, paragraphs, signature, image }: AboutPr
 
                     {/* Content */}
                     <div className="lg:py-8 text-center lg:text-left">
-                        <span className="font-heading text-sm italic text-sage tracking-[0.2em] uppercase mb-2 block">
+                        <span className="font-heading text-sm italic text-secondary tracking-[0.2em] uppercase mb-2 block">
                             {subtitle}
                         </span>
-                        <h2 className="font-heading text-4xl md:text-5xl text-charcoal mb-8">
+                        <h2 className="font-heading text-4xl md:text-5xl mb-8">
                             {title}
                         </h2>
 
                         {paragraphs.map((paragraph, index) => (
-                            <p key={index} className="text-warm-gray mb-6 leading-relaxed">
+                            <p key={index} className=" mb-6 leading-relaxed">
                                 {paragraph}
                             </p>
                         ))}

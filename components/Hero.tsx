@@ -31,7 +31,7 @@ export function Hero({
 
             <div className="relative z-10 text-center max-w-4xl px-6">
                 {/* Tagline */}
-                <span className="opacity-0 animate-fade-in-up animation-delay-300 inline-block font-heading text-sm italic text-accent tracking-[0.3em] uppercase mb-4">
+                <span className="opacity-0 animate-fade-in-up animation-delay-300 inline-block font-heading text-sm italic text-secondary tracking-[0.3em] uppercase mb-4">
                     {tagline}
                 </span>
 

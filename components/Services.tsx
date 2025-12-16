@@ -24,7 +24,7 @@ export function Services({ subtitle, title, items }: ServicesProps) {
     const { ref, isInView } = useInView();
 
     return (
-        <section id="services" className="py-24 bg-ivory">
+        <section id="services" className="py-24 bg-background">
             <div className="container mx-auto px-6">
                 {/* Header */}
                 <div
