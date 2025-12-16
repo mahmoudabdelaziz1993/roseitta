@@ -1,19 +1,18 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Lora } from "next/font/google";
+import { Oregano, Fauna_One } from "next/font/google";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({
+const limelight = Oregano({
   variable: "--font-cormorant",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  style: ["normal", "italic"],
+  weight: ["400"],
 });
 
-const lora = Lora({
+const lora = Fauna_One({
   variable: "--font-lora",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
+  weight: ["400"],
+  style: ["normal"],
 });
 
 export const metadata: Metadata = {
@@ -29,7 +28,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${cormorant.variable} ${lora.variable}`}>
+      <body className={`${limelight.variable} ${lora.variable}`}>
         {children}
       </body>
     </html>

@@ -28,10 +28,10 @@ export function Gallery({ subtitle, title, items }: GalleryProps) {
                     className={`text-center mb-16 transition-all duration-700 ${isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                         }`}
                 >
-                    <span className="font-[family-name:var(--font-cormorant)] text-sm italic text-sage tracking-[0.2em] uppercase mb-2 block">
+                    <span className="font-heading text-sm italic text-sage tracking-[0.2em] uppercase mb-2 block">
                         {subtitle}
                     </span>
-                    <h2 className="font-[family-name:var(--font-cormorant)] text-4xl md:text-5xl text-charcoal relative inline-block">
+                    <h2 className="font-heading text-4xl md:text-5xl text-charcoal relative inline-block">
                         {title}
                         <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 w-16 h-px bg-gradient-to-r from-transparent via-blush to-transparent" />
                     </h2>
@@ -58,7 +58,7 @@ export function Gallery({ subtitle, title, items }: GalleryProps) {
 
                             {/* Caption */}
                             <div className="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
-                                <h4 className="font-[family-name:var(--font-cormorant)] text-xl mb-1">
+                                <h4 className="font-heading text-xl mb-1">
                                     {item.title}
                                 </h4>
                                 <span className="text-sm text-blush-light">{item.category}</span>

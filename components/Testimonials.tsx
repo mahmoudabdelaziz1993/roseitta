@@ -34,10 +34,10 @@ export function Testimonials({ subtitle, title, items }: TestimonialsProps) {
                     className={`text-center mb-16 transition-all duration-700 ${isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                         }`}
                 >
-                    <span className="font-[family-name:var(--font-cormorant)] text-sm italic text-sage tracking-[0.2em] uppercase mb-2 block">
+                    <span className="font-heading text-sm italic text-sage tracking-[0.2em] uppercase mb-2 block">
                         {subtitle}
                     </span>
-                    <h2 className="font-[family-name:var(--font-cormorant)] text-4xl md:text-5xl text-charcoal relative inline-block">
+                    <h2 className="font-heading text-4xl md:text-5xl text-charcoal relative inline-block">
                         {title}
                         <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 w-16 h-px bg-gradient-to-r from-transparent via-blush to-transparent" />
                     </h2>
@@ -53,7 +53,7 @@ export function Testimonials({ subtitle, title, items }: TestimonialsProps) {
                             {/* Quote */}
                             <p
                                 key={currentTestimonial.id}
-                                className="font-[family-name:var(--font-cormorant)] text-xl md:text-2xl italic text-charcoal leading-relaxed mb-10 relative transition-opacity duration-300"
+                                className="font-heading text-xl md:text-2xl italic text-charcoal leading-relaxed mb-10 relative transition-opacity duration-300"
                             >
                                 <span className="absolute -top-4 left-1/2 -translate-x-1/2 text-6xl text-blush-light font-serif leading-none">
                                     &ldquo;
@@ -72,7 +72,7 @@ export function Testimonials({ subtitle, title, items }: TestimonialsProps) {
                                     />
                                 </div>
                                 <div className="text-left">
-                                    <h4 className="font-[family-name:var(--font-cormorant)] text-lg text-charcoal">
+                                    <h4 className="font-heading text-lg text-charcoal">
                                         {currentTestimonial.name}
                                     </h4>
                                     <span className="text-sm text-sage">{currentTestimonial.title}</span>

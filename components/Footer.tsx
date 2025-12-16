@@ -45,7 +45,7 @@ export function Footer({ logo, tagline, explore, support, newsletter, copyright 
                     <div>
                         <Link
                             href="/"
-                            className="font-[family-name:var(--font-cormorant)] text-2xl font-medium tracking-wide inline-block mb-4"
+                            className="font-heading text-2xl font-medium tracking-wide inline-block mb-4"
                         >
                             {logo.slice(0, 4)}
                             <span className="text-blush">{logo.slice(4)}</span>
@@ -82,7 +82,7 @@ export function Footer({ logo, tagline, explore, support, newsletter, copyright 
 
                     {/* Explore */}
                     <div>
-                        <h4 className="font-[family-name:var(--font-cormorant)] text-sm uppercase tracking-widest mb-6">
+                        <h4 className="font-heading text-sm uppercase tracking-widest mb-6">
                             Explore
                         </h4>
                         <ul className="space-y-3">
@@ -101,7 +101,7 @@ export function Footer({ logo, tagline, explore, support, newsletter, copyright 
 
                     {/* Support */}
                     <div>
-                        <h4 className="font-[family-name:var(--font-cormorant)] text-sm uppercase tracking-widest mb-6">
+                        <h4 className="font-heading text-sm uppercase tracking-widest mb-6">
                             Support
                         </h4>
                         <ul className="space-y-3">
@@ -120,7 +120,7 @@ export function Footer({ logo, tagline, explore, support, newsletter, copyright 
 
                     {/* Newsletter */}
                     <div>
-                        <h4 className="font-[family-name:var(--font-cormorant)] text-sm uppercase tracking-widest mb-6">
+                        <h4 className="font-heading text-sm uppercase tracking-widest mb-6">
                             {newsletter.title}
                         </h4>
                         <p className="text-white/70 text-sm mb-4">{newsletter.description}</p>
@@ -135,7 +135,7 @@ export function Footer({ logo, tagline, explore, support, newsletter, copyright 
                             />
                             <Button
                                 type="submit"
-                                className={`px-4 font-[family-name:var(--font-cormorant)] uppercase tracking-wider text-xs ${isSubscribed ? "bg-sage" : "bg-blush hover:bg-blush-dark"
+                                className={`px-4 font-heading uppercase tracking-wider text-xs ${isSubscribed ? "bg-sage" : "bg-blush hover:bg-blush-dark"
                                     }`}
                             >
                                 {isSubscribed ? "✓" : "Join"}

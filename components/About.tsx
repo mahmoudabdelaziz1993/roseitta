@@ -35,10 +35,10 @@ export function About({ subtitle, title, paragraphs, signature, image }: AboutPr
 
                     {/* Content */}
                     <div className="lg:py-8 text-center lg:text-left">
-                        <span className="font-[family-name:var(--font-cormorant)] text-sm italic text-sage tracking-[0.2em] uppercase mb-2 block">
+                        <span className="font-heading text-sm italic text-sage tracking-[0.2em] uppercase mb-2 block">
                             {subtitle}
                         </span>
-                        <h2 className="font-[family-name:var(--font-cormorant)] text-4xl md:text-5xl text-charcoal mb-8">
+                        <h2 className="font-heading text-4xl md:text-5xl text-charcoal mb-8">
                             {title}
                         </h2>
 
@@ -48,7 +48,7 @@ export function About({ subtitle, title, paragraphs, signature, image }: AboutPr
                             </p>
                         ))}
 
-                        <p className="font-[family-name:var(--font-cormorant)] text-2xl italic text-blush mt-10">
+                        <p className="font-heading text-2xl italic text-blush mt-10">
                             {signature}
                         </p>
                     </div>

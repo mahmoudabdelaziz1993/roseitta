@@ -138,10 +138,10 @@ Sent from Roseitta Website`;
                     className={`text-center mb-12 transition-all duration-700 ${isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                         }`}
                 >
-                    <span className="font-[family-name:var(--font-cormorant)] text-sm italic text-sage tracking-[0.2em] uppercase mb-2 block">
+                    <span className="font-heading text-sm italic text-sage tracking-[0.2em] uppercase mb-2 block">
                         Begin Your Journey
                     </span>
-                    <h2 className="font-[family-name:var(--font-cormorant)] text-4xl md:text-5xl text-charcoal relative inline-block">
+                    <h2 className="font-heading text-4xl md:text-5xl text-charcoal relative inline-block">
                         Request a Custom Piece
                         <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 w-16 h-px bg-gradient-to-r from-transparent via-blush to-transparent" />
                     </h2>
@@ -149,14 +149,14 @@ Sent from Roseitta Website`;
 
                 {/* Form Card */}
                 <Card
-                    className={`max-w-3xl mx-auto border-espresso/10 bg-white shadow-lg transition-all duration-700 ${isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+                    className={`max-w-3xl mx-auto border-espresso/10  shadow-lg transition-all duration-700 ${isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                         }`}
                     style={{ transitionDelay: "200ms" }}
                 >
                     {!isSubmitted ? (
                         <>
                             <CardHeader className="text-center border-b border-espresso/10 pb-6">
-                                <CardTitle className="font-[family-name:var(--font-cormorant)] text-2xl font-normal text-charcoal">
+                                <CardTitle className="font-heading text-2xl font-normal text-charcoal">
                                     Custom Order Inquiry
                                 </CardTitle>
                                 <CardDescription className="text-warm-gray">
@@ -169,7 +169,7 @@ Sent from Roseitta Website`;
                                     <div className="grid md:grid-cols-2 gap-6">
                                         {/* First Name */}
                                         <div className="space-y-2">
-                                            <Label htmlFor="firstName" className="font-[family-name:var(--font-cormorant)] uppercase tracking-wider text-xs text-charcoal">
+                                            <Label htmlFor="firstName" className="font-heading uppercase tracking-wider text-xs text-charcoal">
                                                 First Name <span className="text-blush">*</span>
                                             </Label>
                                             <Input
@@ -184,7 +184,7 @@ Sent from Roseitta Website`;
 
                                         {/* Last Name */}
                                         <div className="space-y-2">
-                                            <Label htmlFor="lastName" className="font-[family-name:var(--font-cormorant)] uppercase tracking-wider text-xs text-charcoal">
+                                            <Label htmlFor="lastName" className="font-heading uppercase tracking-wider text-xs text-charcoal">
                                                 Last Name <span className="text-blush">*</span>
                                             </Label>
                                             <Input
@@ -199,7 +199,7 @@ Sent from Roseitta Website`;
 
                                         {/* Email */}
                                         <div className="space-y-2">
-                                            <Label htmlFor="email" className="font-[family-name:var(--font-cormorant)] uppercase tracking-wider text-xs text-charcoal">
+                                            <Label htmlFor="email" className="font-heading uppercase tracking-wider text-xs text-charcoal">
                                                 Email Address <span className="text-blush">*</span>
                                             </Label>
                                             <Input
@@ -215,7 +215,7 @@ Sent from Roseitta Website`;
 
                                         {/* Phone */}
                                         <div className="space-y-2">
-                                            <Label htmlFor="phone" className="font-[family-name:var(--font-cormorant)] uppercase tracking-wider text-xs text-charcoal">
+                                            <Label htmlFor="phone" className="font-heading uppercase tracking-wider text-xs text-charcoal">
                                                 Phone Number
                                             </Label>
                                             <Input
@@ -230,7 +230,7 @@ Sent from Roseitta Website`;
 
                                         {/* Occasion */}
                                         <div className="space-y-2">
-                                            <Label htmlFor="occasion" className="font-[family-name:var(--font-cormorant)] uppercase tracking-wider text-xs text-charcoal">
+                                            <Label htmlFor="occasion" className="font-heading uppercase tracking-wider text-xs text-charcoal">
                                                 Occasion Type <span className="text-blush">*</span>
                                             </Label>
                                             <Select required onValueChange={(value) => handleInputChange("occasion", value)}>
@@ -250,7 +250,7 @@ Sent from Roseitta Website`;
 
                                         {/* Event Date */}
                                         <div className="space-y-2">
-                                            <Label htmlFor="eventDate" className="font-[family-name:var(--font-cormorant)] uppercase tracking-wider text-xs text-charcoal">
+                                            <Label htmlFor="eventDate" className="font-heading uppercase tracking-wider text-xs text-charcoal">
                                                 Event Date <span className="text-blush">*</span>
                                             </Label>
                                             <Input
@@ -267,7 +267,7 @@ Sent from Roseitta Website`;
 
                                     {/* Description */}
                                     <div className="space-y-2">
-                                        <Label htmlFor="description" className="font-[family-name:var(--font-cormorant)] uppercase tracking-wider text-xs text-charcoal">
+                                        <Label htmlFor="description" className="font-heading uppercase tracking-wider text-xs text-charcoal">
                                             Describe Your Vision <span className="text-blush">*</span>
                                         </Label>
                                         <Textarea
@@ -282,7 +282,7 @@ Sent from Roseitta Website`;
 
                                     {/* Photo Upload Section */}
                                     <div className="space-y-4">
-                                        <Label className="font-[family-name:var(--font-cormorant)] uppercase tracking-wider text-xs text-charcoal flex items-center gap-2">
+                                        <Label className="font-heading uppercase tracking-wider text-xs text-charcoal flex items-center gap-2">
                                             <ImageIcon className="w-4 h-4" />
                                             Inspiration Photos
                                             <span className="text-soft-gray font-normal lowercase tracking-normal">(up to 5 images)</span>
@@ -356,7 +356,7 @@ Sent from Roseitta Website`;
                                     <div className="grid md:grid-cols-2 gap-6">
                                         {/* Budget */}
                                         <div className="space-y-2">
-                                            <Label htmlFor="budget" className="font-[family-name:var(--font-cormorant)] uppercase tracking-wider text-xs text-charcoal">
+                                            <Label htmlFor="budget" className="font-heading uppercase tracking-wider text-xs text-charcoal">
                                                 Budget Range
                                             </Label>
                                             <Select onValueChange={(value) => handleInputChange("budget", value)}>
@@ -374,7 +374,7 @@ Sent from Roseitta Website`;
 
                                         {/* Referral */}
                                         <div className="space-y-2">
-                                            <Label htmlFor="referral" className="font-[family-name:var(--font-cormorant)] uppercase tracking-wider text-xs text-charcoal">
+                                            <Label htmlFor="referral" className="font-heading uppercase tracking-wider text-xs text-charcoal">
                                                 How Did You Find Us?
                                             </Label>
                                             <Select onValueChange={(value) => handleInputChange("referral", value)}>
@@ -398,7 +398,7 @@ Sent from Roseitta Website`;
                                         <Button
                                             type="submit"
                                             size="lg"
-                                            className="bg-gradient-to-r from-blush to-blush-dark text-white hover:opacity-90 font-[family-name:var(--font-cormorant)] uppercase tracking-widest text-sm px-12 gap-2"
+                                            className="bg-gradient-to-r from-blush to-blush-dark text-white hover:opacity-90 font-heading uppercase tracking-widest text-sm px-12 gap-2"
                                         >
                                             <MessageCircle className="w-4 h-4" />
                                             Send via WhatsApp
@@ -418,7 +418,7 @@ Sent from Roseitta Website`;
                             <div className="w-16 h-16 rounded-full bg-sage-light flex items-center justify-center mx-auto mb-6">
                                 <CheckCircle className="w-8 h-8 text-sage-dark" />
                             </div>
-                            <h3 className="font-[family-name:var(--font-cormorant)] text-2xl text-sage-dark mb-3">
+                            <h3 className="font-heading text-2xl text-sage-dark mb-3">
                                 Thank You for Your Inquiry!
                             </h3>
                             <p className="text-warm-gray max-w-md mx-auto">

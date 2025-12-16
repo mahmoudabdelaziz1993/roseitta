@@ -33,28 +33,28 @@
 
   /* Custom Roseitta Colors - New Palette */
   /* Pale Oak - warm beige (background) */
-  --color-ivory: #d1c1ac;
-  --color-ivory-warm: #e0d4c3;
-  --color-cream: #c2af90;
+  --color-ivory: #cca4b4;
+  --color-ivory-warm: #eae0d7;
+  --color-cream: #f1eae4;
 
   /* Rosewood - dusty pink/mauve (primary accent) */
-  --color-blush: #ac6b85;
-  --color-blush-light: #c48fa4;
-  --color-blush-dark: #8a5669;
+  --color-blush: #9d5874;
+  --color-blush-light: #91c0ca;
+  --color-blush-dark: #754357;
 
   /* Pacific Blue - teal (secondary accent) */
-  --color-sage: #569ead;
+  --color-sage: #5aa1af;
   --color-sage-light: #7cb5c1;
-  --color-sage-dark: #447d8a;
+  --color-sage-dark: #3c707c;
 
   /* Rosewood as rose-gold alternative */
-  --color-rose-gold: #ac6b85;
+  --color-rose-gold: #a78862;
 
   /* Black & Browns */
   --color-charcoal: #000000;
-  --color-espresso: #4d2c1f;
-  --color-warm-gray: #5a4a3f;
-  --color-soft-gray: #8a7a6f;
+  --color-espresso: #a78862;
+  --color-warm-gray: #858585;
+  --color-soft-gray: #e0e0e0;
 
   /* Radius */
   --radius-sm: calc(var(--radius) - 4px);
@@ -68,24 +68,24 @@
   --radius: 0.625rem;
 
   /* Roseitta Light Theme - New Palette */
-  --background: #d1c1ac;
-  --foreground: #000000;
-  --card: #e8ddd0;
-  --card-foreground: #000000;
+  --background: #f1eae4;
+  --foreground: #48261e;
+  --card: #e3d7c9;
+  --card-foreground: #48261e;
   --popover: #e8ddd0;
-  --popover-foreground: #000000;
-  --primary: #ac6b85;
-  --primary-foreground: #ffffff;
-  --secondary: #569ead;
-  --secondary-foreground: #ffffff;
-  --muted: #c2af90;
+  --popover-foreground: #1d0f0c;
+  --primary: #c25b77;
+  --primary-foreground: #e3d7c9;
+  --secondary: #68a8b6;
+  --secondary-foreground: #48261e;
+  --muted: #f1eae4;
   --muted-foreground: #4d2c1f;
-  --accent: #c48fa4;
-  --accent-foreground: #000000;
+  --accent: #b38b6b;
+  --accent-foreground: #48261e;
   --destructive: oklch(0.577 0.245 27.325);
   --border: rgba(172, 107, 133, 0.25);
-  --input: #e0d4c3;
-  --ring: #ac6b85;
+  --input: #eae0d7;
+  --ring: #68a8b6;
 }
 
 @layer base {
@@ -94,7 +94,7 @@
   }
 
   body {
-    @apply bg-ivory text-charcoal antialiased;
+    @apply bg-background text-foreground antialiased;
     font-family: var(--font-body);
   }
 

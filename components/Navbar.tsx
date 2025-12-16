@@ -31,15 +31,15 @@ export function Navbar({ logo, links, cta }: NavbarProps) {
     return (
         <nav
             className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${isScrolled
-                    ? "py-3 bg-ivory/95 backdrop-blur-md border-b border-espresso/10"
-                    : "py-5 bg-transparent"
+                ? "py-3 bg-background/50 backdrop-blur-md border-b border-espresso/10"
+                : "py-5 bg-transparent"
                 }`}
         >
             <div className="container mx-auto px-6 flex items-center justify-between">
                 {/* Logo */}
                 <Link
                     href="/"
-                    className="font-[family-name:var(--font-cormorant)] text-2xl font-medium tracking-wide text-charcoal"
+                    className="font-heading text-2xl font-medium tracking-wide text-charcoal"
                 >
                     {logo.slice(0, 4)}
                     <span className="text-blush">{logo.slice(4)}</span>
@@ -51,7 +51,7 @@ export function Navbar({ logo, links, cta }: NavbarProps) {
                         <li key={link.label}>
                             <Link
                                 href={link.href}
-                                className="font-[family-name:var(--font-cormorant)] text-sm uppercase tracking-widest text-charcoal hover:text-blush transition-colors relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-px after:bg-blush after:transition-all hover:after:w-full"
+                                className="text-sm uppercase tracking-widest text-charcoal hover:text-blush transition-colors relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-px after:bg-blush after:transition-all hover:after:w-full"
                             >
                                 {link.label}
                             </Link>
@@ -60,7 +60,7 @@ export function Navbar({ logo, links, cta }: NavbarProps) {
                     <li>
                         <Button
                             asChild
-                            className="bg-blush hover:bg-blush-dark text-white font-[family-name:var(--font-cormorant)] uppercase tracking-widest text-sm px-6"
+                        // className="bg-blush hover:bg-blush-dark text-white font-heading uppercase tracking-widest text-sm px-6"
                         >
                             <Link href={cta.href}>{cta.label}</Link>
                         </Button>
@@ -86,7 +86,7 @@ export function Navbar({ logo, links, cta }: NavbarProps) {
                                 <Link
                                     href={link.href}
                                     onClick={() => setIsMobileMenuOpen(false)}
-                                    className="font-[family-name:var(--font-cormorant)] text-sm uppercase tracking-widest text-charcoal hover:text-blush transition-colors"
+                                    className="font-heading text-sm uppercase tracking-widest text-charcoal hover:text-blush transition-colors"
                                 >
                                     {link.label}
                                 </Link>
@@ -95,7 +95,7 @@ export function Navbar({ logo, links, cta }: NavbarProps) {
                         <li className="mt-2">
                             <Button
                                 asChild
-                                className="bg-blush hover:bg-blush-dark text-white font-[family-name:var(--font-cormorant)] uppercase tracking-widest text-sm px-6"
+                                className="bg-blush hover:bg-blush-dark text-white font-heading uppercase tracking-widest text-sm px-6"
                             >
                                 <Link href={cta.href} onClick={() => setIsMobileMenuOpen(false)}>
                                     {cta.label}

@@ -32,10 +32,10 @@ export function Services({ subtitle, title, items }: ServicesProps) {
                     className={`text-center mb-16 transition-all duration-700 ${isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                         }`}
                 >
-                    <span className="font-[family-name:var(--font-cormorant)] text-sm italic text-sage tracking-[0.2em] uppercase mb-2 block">
+                    <span className="font-heading text-sm italic text-sage tracking-[0.2em] uppercase mb-2 block">
                         {subtitle}
                     </span>
-                    <h2 className="font-[family-name:var(--font-cormorant)] text-4xl md:text-5xl text-charcoal relative inline-block">
+                    <h2 className="font-heading text-4xl md:text-5xl text-charcoal relative inline-block">
                         {title}
                         <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 w-16 h-px bg-gradient-to-r from-transparent via-blush to-transparent" />
                     </h2>
@@ -61,16 +61,16 @@ export function Services({ subtitle, title, items }: ServicesProps) {
                             </div>
 
                             <CardContent className="p-6">
-                                <span className="font-[family-name:var(--font-cormorant)] text-xs uppercase tracking-widest text-sage mb-2 block">
+                                <span className="font-heading text-xs uppercase tracking-widest text-sage mb-2 block">
                                     {service.tag}
                                 </span>
-                                <h3 className="font-[family-name:var(--font-cormorant)] text-xl text-charcoal mb-3">
+                                <h3 className="font-heading text-xl text-charcoal mb-3">
                                     {service.title}
                                 </h3>
                                 <p className="text-sm text-warm-gray mb-4 leading-relaxed">
                                     {service.description}
                                 </p>
-                                <p className="font-[family-name:var(--font-cormorant)] text-lg text-blush">
+                                <p className="font-heading text-lg text-blush">
                                     {service.price}
                                     <span className="text-sm text-soft-gray ml-1">{service.priceNote}</span>
                                 </p>
