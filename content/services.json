@@ -3,40 +3,31 @@
     "title": "Bespoke Embroidery Services",
     "items": [
         {
-            "id": "bridal",
-            "tag": "Bridal",
-            "title": "Wedding Gown Embroidery",
-            "description": "Transform your bridal gown into a one-of-a-kind masterpiece with custom embroidered details—from delicate lace motifs to personalized monograms.",
-            "price": "From $2,500",
-            "priceNote": "/ custom project",
-            "image": "https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=375&fit=crop"
+            "id": "baby-set",
+            "tag": "Pour Le Bébé",
+            "title": "The Heirloom Arrival Set",
+            "description": "Welcome your little star in bespoke luxury. Our 5-piece sets are crafted in the softest fabrics and personalized with your choice of delicate custom embroidery or exquisite printed motifs—a timeless keepsake for a beautiful beginning.",
+            "price": "From $380",
+            "priceNote": "/ curated set",
+            "image": "/Images/services/baby-set.png"
         },
         {
-            "id": "veils",
-            "tag": "Veils & Accessories",
-            "title": "Embroidered Veils",
-            "description": "Cathedral-length or chapel-style veils adorned with hand-stitched florals, scattered crystals, and the softest silk threads.",
-            "price": "From $1,800",
-            "priceNote": "/ piece",
-            "image": "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&h=375&fit=crop"
+            "id": "bridal-florals",
+            "tag": "Pour La Mariée",
+            "title": "The Bride's Bloom Collection",
+            "description": "Beyond the bouquet. We provide the flowers and all accompanying elegant necessities to weave your floral vision into reality—from delicate petal accents to breathtaking ceremony installations.",
+            "price": "Consultation",
+            "priceNote": "/ bespoke design",
+            "image": "/Images/services/bridal-florals.png"
         },
         {
-            "id": "heirlooms",
-            "tag": "Heirlooms",
-            "title": "Christening & Ceremony",
-            "description": "Precious christening gowns, blessing outfits, and ceremonial pieces crafted to become treasured family heirlooms.",
-            "price": "From $1,200",
-            "priceNote": "/ piece",
-            "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&h=375&fit=crop"
-        },
-        {
-            "id": "linens",
-            "tag": "Home & Linens",
-            "title": "Luxury Table Linens",
-            "description": "Exquisite tablecloths, napkins, and runners featuring intricate monograms and botanical embroidery for refined entertaining.",
-            "price": "From $800",
-            "priceNote": "/ set",
-            "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&h=375&fit=crop"
+            "id": "handkerchiefs",
+            "tag": "Sentimental",
+            "title": "Lace & Promise Handkerchiefs",
+            "description": "A whispered heirloom for your wedding day. Each handkerchief is handmade, then adorned with fine embroidery or subtle printed romance, designed to capture a treasured moment and be passed down through generations.",
+            "price": "From $120",
+            "priceNote": "/ heirloom piece",
+            "image": "/Images/services/handkerchiefs.png"
         }
     ]
 }
